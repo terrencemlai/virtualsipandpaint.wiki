@@ -1,1 +1,1 @@
-# Welcome to the Virtual Sip & Paint
+# Welcome to Virtual Sip & Paint
