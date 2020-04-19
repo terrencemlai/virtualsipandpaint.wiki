@@ -1,0 +1,1 @@
+Virtual Sip & Paint (working title) takes the popular format of sip-and-paint parties to the digital canvas.  Multiple users can paint together on the same canvas remotely.  BYOB!
