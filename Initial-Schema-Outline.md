@@ -8,15 +8,14 @@ Users
 Rooms
 - id
 - host_id
-- room_token
+- room_token (this gets shared to other collaborators as query string or for them to input)
 - htmlURI (this is the string version of the HTML canvas element)
 
 
-Room Membership
+Room Membership (allows for guests to enter rooms without an account)
 - (id)
-- room_token
-- guest_id (randomly generated, but stored in frontend state under Session slice)
-- guest_username
+- room_token (likely stored in frontend Session slice of state)
+- guest_username (required; if the user is logged in, it will default to their account's username)
 - user_id (not required, if user is also logged in)
 
 
